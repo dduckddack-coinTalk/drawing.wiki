@@ -3,7 +3,7 @@
 
 # REST API
 
-URI : `POST` / drawing / uploadImage
+### URI : `POST` / drawing / uploadImage
 사용자가 편집한 차트 이미지를 저장하는 API.
 
 Parameters
@@ -27,7 +27,12 @@ Responses
 }
 </pre>
 
-URI : `GET` / drawing / uploadImage
+
+
+
+
+<br></br>
+### URI : `GET` / drawing / getImage
 사용자가 저장한 차트 이미지를 조회하고 불러오는 API.
 
 Parameters
