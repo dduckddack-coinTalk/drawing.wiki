@@ -38,7 +38,7 @@ Responses
 Parameters
 | name | type | Description | Default |
 |:---|:---:|:---:|:---:|
-| `userId` |String|해당 유저 아이디||
+| `userId` |String|조회할 유저의 아이디||
 
 Responses
 <pre>
